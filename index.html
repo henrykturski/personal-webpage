@@ -41,21 +41,21 @@
         Associate Professor
         Institute of High Pressure Physics, Polish Academy of Sciences (UNIPRESS)
         Al. Prymasa Tysiąclecia 98, 01-424 Warsaw, Poland
+        <span id="email"></span>
+      <script>
+        const user = "henryk.turski";
+        const domain = "unipress.waw.pl";
+      
+        const email = user + String.fromCharCode(64) + domain;
+      
+        const link = document.createElement("a");
+        link.href = "mailto:" + email;
+        link.textContent = email;
+      
+        document.getElementById("email").appendChild(link);
+      </script>
       </p>
-      <span id="email"></span>
-
-<script>
-  const user = "henryk.turski";
-  const domain = "unipress.waw.pl";
-
-  const email = user + String.fromCharCode(64) + domain;
-
-  const link = document.createElement("a");
-  link.href = "mailto:" + email;
-  link.textContent = email;
-
-  document.getElementById("email").appendChild(link);
-</script>
+      
 
       <a class="btn" href="projects.html">
         Explore projects
