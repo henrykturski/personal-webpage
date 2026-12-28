@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "vission",
+    "title": "VISSION",
+    "subtitle": "GaN laser integration with SiN photonics",
+    "description": "Electrochemical release and transfer of GaN-based laser devices for integration with silicon nitride photonic platforms.",
+    "status": "ongoing",
+    "order": 1,
+    "featured": true,
+    "start_year": 2022
+  },
+  {
+    "slug": "photonic-crystal-lasers",
+    "title": "Photonic Crystal Lasers",
+    "subtitle": "Visible light sources with photonic crystals",
+    "description": "Research on photonic-crystal concepts for next-generation visible semiconductor light sources based on III-nitride materials.",
+    "status": "ongoing",
+    "order": 2,
+    "featured": true,
+    "start_year": null
+  },
+  {
+    "slug": "dualtronics",
+    "title": "Dualtronics",
+    "subtitle": "Dual-side epitaxy",
+    "description": "Exploring epitaxial growth on opposite sides of nitride substrates and its opportunities for semiconductor device structures.",
+    "status": "ongoing",
+    "order": 3,
+    "featured": true,
+    "start_year": null
+  }
+]
